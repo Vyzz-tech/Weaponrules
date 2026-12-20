@@ -1,0 +1,5 @@
+name: WeaponRules
+version: 1.0.0
+main: dev.weaponrules.WeaponRules
+api-version: '1.21'
+description: Mace cannot be enchanted and has a 30s cooldown; spear lunge has a 10s cooldown.

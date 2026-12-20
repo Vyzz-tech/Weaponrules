@@ -1,0 +1,5 @@
+# WeaponRules config
+# Mace cooldown after a hit, in seconds
+mace-cooldown-seconds: 30
+# Spear lunge cooldown, in seconds
+lunge-cooldown-seconds: 10
